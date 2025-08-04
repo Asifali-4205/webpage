@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zomato Clone</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>Zomato Clone</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Order</a>
+      <a href="#">Login</a>
+    </nav>
+  </header>
+
+  <div class="search-container">
+    <input type="text" id="search" placeholder="Search for restaurants or dishes..." />
+  </div>
+
+  <div class="filters">
+    <select id="cuisineFilter">
+      <option value="">All Cuisines</option>
+      <option value="Italian">Italian</option>
+      <option value="Indian">Indian</option>
+      <option value="Japanese">Japanese</option>
+      <option value="American">American</option>
+    </select>
+
+    <select id="ratingFilter">
+      <option value="">All Ratings</option>
+      <option value="4.5">4.5+</option>
+      <option value="4.0">4.0+</option>
+    </select>
+  </div>
+
+  <section class="restaurant-list" id="restaurantList">
+    <!-- Restaurant cards inserted here dynamically -->
+  </section>
+
+  <div class="cart" id="cart">
+    <h3>🛒 Cart</h3>
+    <div id="cartItems"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
